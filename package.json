@@ -33,7 +33,7 @@
     "update-notifier": "^2.2.0"
   },
   "devDependencies": {
-    "eslint": "^4.3.0",
+    "eslint": "^10.4.1",
     "jest": "^20.0.4"
   }
 }
